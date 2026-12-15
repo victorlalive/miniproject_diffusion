@@ -15,7 +15,17 @@ Based on "Elucidating the Design Space of Diffusion-Based Generative Models" (Ka
 
 ![real vs generated](true_images.png)
 
+<p align="center">
+  <img src="true_images.png" width="800"><br>
+  <em>Real images from the FashionMNIST dataset</em>
+</p>
+
 ![real vs generated](mode_unet64_epoch150.png)
+
+<p align="center">
+  <img src="true_images.png" width="800"><br>
+  <em>generated images by the unet64 model (150 epoche)</em>
+</p>
 
 ![real vs generated](fid.png)
 
