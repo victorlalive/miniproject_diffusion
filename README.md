@@ -13,3 +13,10 @@ Based on "Elucidating the Design Space of Diffusion-Based Generative Models" (Ka
    - I used a U-Net (the image goes down to 8x8 and back up), so the network can see the whole shape of the clothes
    - I adjusted parameters (number of channels, epoche) to increase the similarity between the generated images and the data set 
 
+![real vs generated](true_images.png)
+
+![real vs generated](mode_unet64_epoch150.png)
+
+![real vs generated](fid.png)
+
+![real vs generated](loss_curves.png)
