@@ -32,13 +32,12 @@ Train a model able to generate images that are vers similar to those on the Fash
   <em>generated images by the unet64 model (150 epoche)</em>
 </p>
 
-
-
-
-
-![real vs generated](fid.png)
-
-![real vs generated](loss_curves.png)
+<table align="center">
+  <tr>
+    <td align="center"><img src="true_images.png" width="400"><br><em>Real images (FashionMNIST)</em></td>
+    <td align="center"><img src="model_unet64_epoch150.png" width="400"><br><em>Generated images (U-Net 64, 150 epochs)</em></td>
+  </tr>
+</table>
 
 ## Training loss
 
@@ -46,3 +45,33 @@ Train a model able to generate images that are vers similar to those on the Fash
   <img src="loss_curves.png" width="600"><br>
   <em>Training loss per epoch for each model</em>
 </p>
+
+Also, Unet64's compute cost is greater than its opponents, as it took ~12h on my setup (macbook air m2 16Go), compared to ~5h for the conditional one. 
+
+## Denoiser
+
+<p align="center">
+  <img src="denoising_comparison.png" width="800"><br>
+  <em>Generation of one image for each model, starting from the same noise</em>
+</p>
+
+The shapes only appear in the last few steps. We can see that the models are not going for the same kind of shapes, even given the same noise. 
+
+Both baseline and conditional are far from giving good results. Unet32 can sometimes generate credible images, and Unet64 do it fairly often
+
+## Evaluation (FID)
+
+<p align="center">
+  <img src="fid.png" width="600"><br>
+  <em>FID of each model (lower is better)</em>
+</p>
+
+FID is a tool used to determine the similarity between true images (from FashionMNIST) and generated ones. 
+
+As we compute only 1000 images, even 1000 real images compared with 1000 other real images won't give a perfect score. This score will be our baseline. 
+
+Here again, the Unet64 model outperforms the others.
+
+## How to run it
+
+Open `miniproject.ipynb` and run the cells in order
