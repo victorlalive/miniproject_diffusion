@@ -25,19 +25,14 @@ Train a model able to generate images that are vers similar to those on the Fash
 ![real vs generated](true_images.png) ![real vs generated](model_unet64_epoch150.png)
 
 <p align="center">
-  <img src="true_images.png" width="400"><br>
+  <img src="true_images.png" width="600"><br>
   <em>Real images from the FashionMNIST dataset</em>
 </p> <p align="center">
-  <img src="model_unet64_epoch150.png" width="400"><br>
+  <img src="model_unet64_epoch150.png" width="600"><br>
   <em>generated images by the unet64 model (150 epoche)</em>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center"><img src="true_images.png" width="400"><br><em>Real images (FashionMNIST)</em></td>
-    <td align="center"><img src="model_unet64_epoch150.png" width="400"><br><em>Generated images (U-Net 64, 150 epochs)</em></td>
-  </tr>
-</table>
+
 
 ## Training loss
 
