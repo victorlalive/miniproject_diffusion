@@ -60,7 +60,7 @@ Both baseline and conditional are far from giving good results. Unet32 can somet
 
 FID is a tool used to determine the similarity between true images (from FashionMNIST) and generated ones. 
 
-As we compute only 1000 images, even 1000 real images compared with 1000 other real images won't give a perfect score. This score will be our baseline. 
+As we compute only 1000 images, even 1000 real images compared with 1000 other real images won't give a perfect score. This score will be our reference for the best score achievable. 
 
 Here again, the Unet64 model outperforms the others.
 
