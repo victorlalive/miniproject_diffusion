@@ -36,6 +36,8 @@ Train a model able to generate images that are vers similar to those on the Fash
   <em>Training loss per epoch for each model</em>
 </p>
 
+Unet64 is better than the others model. It is clear for the conditional, and we infer that it would be the case for baseline and Unet32, If we let them run for 150 epoche as well. 
+
 Also, Unet64's compute cost is greater than its opponents, as it took ~12h on my setup (macbook air m2 16Go), compared to ~5h for the conditional one. 
 
 ## Denoiser
