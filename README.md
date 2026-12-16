@@ -64,6 +64,17 @@ As we compute only 1000 images, even 1000 real images compared with 1000 other r
 
 Here again, the Unet64 model outperforms the others.
 
+## Conclusion
+
+Each improvement made the generated images more similar with the real ones. 
+
+The baseline and the conditional model mostly produce white shapes that don't look like clothes. 
+
+The 2 UNet models produce recognizable clothes, altough Unet64 is better. 
+
+The loss, the FID and the images all agree on this ranking, and while UNet64 gives the best results, it is also the most expensive to train.
+
+
 ## How to run it
 
 Open `miniproject.ipynb` and run the cells in order
